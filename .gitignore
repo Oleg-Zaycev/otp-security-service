@@ -1,0 +1,16 @@
+# Build output
+build/
+.gradle/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.log
+
+# OTP codes file
+otp-codes.txt
+
+# Runtime tokens
+token.txt
+admin-token.txt

@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: otp-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/otp_service
+    username: postgres
+    password: 12345
+  sql:
+    init:
+      mode: always
+
+jwt:
+  secret: "education-only-jwt-secret-key-change-me-0123456789-0123456789-0123456789"
+  expiration-ms: 3600000
+
+notify:
+  file:
+    path: otp-codes.txt
+  telegram:
+    api-url: https://api.telegram.org
+    bot-token: PUT-YOUR-BOT-TOKEN-HERE
+
+logging:
+  level:
+    com.example.otp: INFO
